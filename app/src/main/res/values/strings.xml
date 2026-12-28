@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">LuxeVista_Resort</string>
+    <string-array name="room_types">
+        <item>All</item>
+        <item>Premium</item>
+        <item>Deluxe</item>
+        <item>Suite</item>
+        <item>Family</item>
+        <item>Beachfront</item>
+        <item>Panoramic</item>
+    </string-array>
+</resources>

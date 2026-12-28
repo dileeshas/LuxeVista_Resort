@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/baseline_home_24"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_stay"
+        android:icon="@drawable/reserved"
+        android:title="Stay" />
+
+    <item
+        android:id="@+id/nav_services"
+        android:icon="@drawable/servicebell50"
+        android:title="Services" />
+
+    <item
+        android:id="@+id/nav_discoveries"
+        android:icon="@drawable/landmark"
+        android:title="Discoveries" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@drawable/user"
+        android:title="Profile"/>
+
+</menu>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/blue"
+    android:orientation="vertical"
+    android:id="@+id/intro">
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="550dp"
+        android:scaleType="fitXY"
+        android:id="@+id/curveimage"
+        android:src="@drawable/curve_image"/>
+
+    <Button
+        android:layout_width="200dp"
+        android:layout_height="90dp"
+        android:id="@+id/getstarted"
+        android:layout_below="@+id/curveimage"
+        android:layout_centerVertical="true"
+        android:layout_marginTop="40dp"
+        android:text="Get Started"
+        android:textSize="20dp"
+        android:layout_centerInParent="true"
+        android:backgroundTint="@color/black"/>
+
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/logo"
+        android:src="@drawable/luxevista_logo"
+        android:layout_centerInParent="true"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="Welcome to"
+        android:textSize="50dp"
+        android:textStyle="bold"
+        android:layout_marginTop="80dp"
+        android:textAlignment="center"
+        android:fontFamily="cursive"/>
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:text="LuxeVista Resort"
+        android:textSize="50dp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:layout_marginTop="145dp"
+        android:fontFamily="cursive"/>
+
+
+</RelativeLayout>

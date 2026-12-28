@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".fragment.Home">
+
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="Discover a Life of Relaxation with Us"
+        android:textSize="29dp"
+        android:textStyle="bold"
+        android:textColor="@color/deepnavy"
+        android:layout_below="@+id/logo"
+        android:textAlignment="center"
+        android:layout_marginTop="11dp"/>
+
+    <ImageView
+        android:id="@+id/lxvistaResort"
+        android:layout_width="wrap_content"
+        android:layout_height="250dp"
+        android:layout_below="@+id/text"
+        android:scaleType="fitXY"
+        android:src="@drawable/lxvista" />
+
+    <ImageView
+        android:id="@+id/logo"
+        android:layout_width="154dp"
+        android:layout_height="120dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/luxevista_logo" />
+
+    <Button
+        android:id="@+id/join"
+        android:layout_width="150dp"
+        android:layout_height="54dp"
+        android:layout_alignEnd="@+id/text"
+        android:layout_marginTop="20dp"
+        android:layout_marginRight="20dp"
+        android:backgroundTint="@color/deepnavy"
+        android:text="Join"
+        android:textSize="20dp" />
+
+    <TextView
+        android:id="@+id/overviewTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Overview"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/deepnavy"
+        android:layout_below="@+id/lxvistaResort"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:id="@+id/overviewCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/overviewTitle"
+        android:layout_margin="16dp"
+        android:background="@drawable/rounded_card_bg"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="For over 10 years, LuxeVista Resort has been a beacon of luxury and relaxation on the serene coast of Galle. We offer elegant rooms, premium services, and unforgettable experiences. Whether you're seeking adventure, or a romantic escape — our resort promises to make your stay truly magical."
+            android:textColor="#444"
+            android:textSize="14sp"
+            android:textStyle="italic"
+            android:lineSpacingExtra="4dp" />
+    </LinearLayout>
+
+
+    <!-- Hotel Authority Card -->
+    <TextView
+        android:id="@+id/authorityTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Meet Our Leadership"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/deepnavy"
+        android:layout_below="@+id/overviewCard"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp"/>
+
+    <LinearLayout
+        android:id="@+id/authority_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/authorityTitle"
+        android:layout_margin="16dp"
+        android:layout_marginTop="141dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/rounded_card_bg"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/authorityImage"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_gravity="center"
+            android:layout_marginBottom="10dp"
+            android:contentDescription="GM Photo"
+            android:scaleType="centerCrop"
+            android:src="@drawable/gmanager" />
+
+        <TextView
+            android:id="@+id/authorityName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="Ms. Olivia Bennett"
+            android:textColor="@color/deepnavy"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/authorityDesignation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="4dp"
+            android:text="General Manager"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/authorityBio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:lineSpacingExtra="4dp"
+            android:text="With 20+ years of hospitality experience, Ms. Olivia Bennett LuxeVista Resort with a focus on excellence and world-class service."
+            android:textColor="#444"
+            android:textSize="14sp" />
+
+    </LinearLayout>
+
+    <!--Contact Details Card -->
+    <TextView
+        android:id="@+id/contactTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Contact Us"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/deepnavy"
+        android:layout_below="@+id/authority_section"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="8dp"/>
+
+    <!--Contact Details Card -->
+    <LinearLayout
+        android:id="@+id/contact_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/contactTitle"
+        android:layout_margin="16dp"
+        android:background="@drawable/rounded_card_bg"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/contactAddress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🏖️ No.45, Beach Road, Galle"
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/contactPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📞 +94 77 123 4567"
+            android:textSize="16sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/contactEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✉️ hello@luxevista.com"
+            android:textSize="16sp"
+            android:textColor="#333" />
+
+        <Button
+            android:id="@+id/buttonOpenMap"
+            android:layout_width="150dp"
+            android:layout_height="wrap_content"
+            android:text="View on Map"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:layout_gravity="center"
+            android:backgroundTint="#1E88E5"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="8dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+
+    <!--FAQ  -->
+    <TextView
+        android:id="@+id/faqTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="FAQs"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:textColor="@color/deepnavy"
+        android:layout_below="@+id/contact_section"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="24dp"
+        android:layout_marginBottom="15dp"/>
+
+    <LinearLayout
+        android:id="@+id/faq_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/faqTitle"
+        android:layout_margin="16dp"
+        android:background="@drawable/rounded_card_bg"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- FAQ 1 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• How do I book a room?"
+            android:textStyle="bold"
+            android:textColor="@color/deepnavy"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You can book rooms directly through the Stay tab. Just choose your dates and preferred room type."
+            android:textColor="#444"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- FAQ 2 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Can I customize my booking with services?"
+            android:textStyle="bold"
+            android:textColor="@color/deepnavy"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Yes! After selecting your room, you'll be able to add spa, fine dining, cabanas, or guided tours before confirming."
+            android:textColor="#444"
+            android:textSize="14sp"
+            android:layout_marginBottom="12dp"/>
+
+        <!-- FAQ 3 -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Is cancellation possible?"
+            android:textStyle="bold"
+            android:textColor="@color/deepnavy"
+            android:textSize="16sp"
+            android:layout_marginBottom="4dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cancellations are allowed up to 24 hours before check-in. Please refer to our policy for more details."
+            android:textColor="#444"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>
+</ScrollView>
